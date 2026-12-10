@@ -1,0 +1,381 @@
+
+/* skip to main styling  */
+.skip {
+  position:absolute;
+  top: -40px;   
+}
+.skip:focus{
+  top: 0;
+  position: absolute;  
+  background-color: #a8c7a8;
+  color:#555555;
+  font-size: 135%;
+}
+:focus{
+  border-width: 3px;
+  border-color: #555555;
+  border-style: solid;
+}
+
+/* nav bar styling  */
+nav li{
+    display:inline;
+    padding-right:1rem;
+    padding-left: 1rem;
+    
+
+    border-right: 1px solid white;
+    font-size: 135%;
+  }
+  
+  nav a{
+    color: #555555;
+    font-weight: bold;
+    text-decoration: none; 
+    
+    
+  }
+  nav a:hover{
+    text-decoration: underline;
+  }
+  /* set font */
+/* this should make the link scroll nicely  */
+  html {
+    font-family: 'Mali';
+    scroll-behavior: smooth;
+    color:#555555;
+
+  }
+  
+  
+  main img{
+    max-width: 80%;
+  }
+ 
+  nav{
+    background-color: #a8c7a8;
+    padding: 25px 0; 
+    text-align: left;
+    
+  }
+  .open{
+    display: grid;
+    grid-template-columns: 1fr 10fr;
+    grid-template-rows: 20fr;
+    gap: 10px;
+    background-color: #a8c7a8;
+    
+    align-items: center;
+  }
+  .open > h1{
+    grid-column: 2/span 1;
+    color:#555555;
+   font-size: 170%;
+   
+
+  }
+  .open > img{
+    grid-column: 1/span 1;
+    max-height: 100px;
+  }
+
+  #main{
+    display: grid;
+    grid-template-columns: 1fr 10fr 1fr;
+    grid-row-gap: 15px;
+    grid-column-gap: 15px;
+    
+  }
+  body{
+    background-color: #ffeffb;
+  }
+  /* Scroll to Top Code taken and modified from https://www.w3schools.com/howto/howto_js_scroll_to_top.asp */
+#myBtn {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 2vh; /* Place the button at the bottom of the page */
+  right: 1.2vw; /* Place the button 30px from the right */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: #a8c7a8; 
+  color: #555555; 
+  padding: 1.75vw; /* Some padding */
+  border-radius: 10px; /* Rounded corners */
+  font-size:115%;
+  z-index: 999;
+  border-width: 3px;
+  border-color: darkolivegreen;
+  border-style: solid;
+  font-weight: 800;
+  font-size:x-large;
+}
+
+#myBtn:hover {
+  text-decoration: underline; 
+}
+  #appetizers{
+    grid-row: 1/span 1;
+    grid-column: 2/span 1;
+  }
+  #entrees{
+    grid-row: 2/span 1;
+    grid-column: 2/span 1;
+  }
+  #desserts{
+    grid-row: 3/span 1;
+    grid-column: 2/span 1;
+  }
+  #message{
+    grid-row: 4/span 1;
+    grid-column: 2/span 1;
+  }
+  h2{
+    display: flex;
+    justify-content: center;
+    font-size: 200%;
+    padding: 3vh;
+  }
+    .appgallery, .entreegallery, .dessertgallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    
+  } 
+  
+  .app,.entree,.dessert{
+    display: flex;
+    flex-direction: row;
+    margin-top: 8%;
+    margin-right: 5%;
+    margin-left: 5%;
+    
+  }
+   
+/* card animation inspired by https://codepen.io/william-goldsworthy/pen/JzVajj */
+.app > div,.entree > div, .dessert >div {
+  display: flex;
+  flex-direction: column;
+  /* height: 280px;
+  width: 200px; */
+  height:30vh;
+  width: 45vw;
+  /* width: 20vh; */
+  background-color: white;
+  border-radius: 20px;
+  /* box-shadow: -1rem 0 3rem #000; */
+  box-shadow: 10px 10px 20px rgb(0 0 0 / 40%), inset 0px 0px 10px rgb(0 0 0 / 30%);
+/*   margin-left: -50px; */
+  transition: 0.4s ease-out;
+  position: relative;
+  left: 0px;
+  justify-content: center;
+  align-items:center;
+  padding: 1.2rem;
+  overflow: scroll;
+}
+ol > li{
+  font-size:100%;
+}
+.entree > div > ol > li{
+  font-size:70%;
+}
+
+.app > div:hover, .entree > div:hover, .dessert > div:hover {
+  transform: translateY(-30px)scale(1);
+  /* transform: translateX(-40px); */
+  transition: 0.3s linear;
+}
+.app > div:focus, .entree > div:focus, .dessert > div:focus {
+  /* transform: translateY(-40px)scale(1.1); */
+  transition: 0.3s linear;
+}
+
+.app > div:hover ~ .app > div, .entree > div:hover ~ .entree > div, .dessert > div:hover ~ .dessert > div {
+  position: relative;
+  left: 50px;
+  transition: 0.4s linear;
+}
+
+/* .app > div:first-child,.entree > div:first-child, .dessert >div:first-child {
+  z-index:5;
+} */
+.activepage{
+  z-index:5;
+}
+.secondpage{
+  z-index:3;
+  margin-left: -11rem;
+  transform: scale(0.95);
+}
+.lastpage{
+  z-index: 0;
+  margin-left: -11rem;
+  transform: scale(0.9);
+ 
+
+}
+
+/* :focus {
+  z-index: 10;
+  /* transform: rotateY(180deg); */
+
+
+/* change this to a javascript function where if its in focus it switches around the classes */
+
+.logos{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-items: center;
+
+}
+.logos > img{
+  width: 100%;
+}
+footer > p{
+  background-color: #a8c7a8;
+  font-weight: 800;
+  font-size:x-large;
+  color:#555555;
+  margin-top: 1rem;
+  padding: 1rem;
+}
+#message > div > a > img:hover{
+  filter: brightness(80%);
+}
+
+
+ /* tablet view  */
+
+ @media(min-width: 700px){
+  .appgallery, .entreegallery, .dessertgallery {
+    display: grid;
+    row-gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+    /* flex-direction: row; */
+    /* max-width: 100%; */
+  } 
+  .app > div,.entree > div, .dessert >div {
+  height:25vh;
+  width: 25vw;
+  }
+  .appgallery > :nth-child(3), .entreegallery > :nth-child(3){
+    /* display: grid; */
+    grid-column: 1/span 2;
+    grid-row: 2;
+    justify-content: center;
+    
+  }
+  .app,.entree,.dessert{
+    margin: 0;
+    margin-right: 5%;
+    
+  }
+  .activepage{
+    z-index:5;
+  }
+  .secondpage{
+    z-index:3;
+    margin-left: -11rem;
+    transform: scale(0.95);
+  }
+  .lastpage{
+    z-index: 0;
+    margin-left: -11rem;
+    transform: scale(0.9);
+  }
+  .logos > a > img{
+    width: 160px;
+    height: 130px;
+    padding-bottom: 2rem;
+
+  }
+  .logos{
+    justify-items: end;
+  }
+  /* :focus {
+    z-index: 10;
+    /* transform: rotateY(180deg); */
+  
+ }
+
+ /* desktop view */
+@media(min-width: 1000px){
+  .appgallery, .entreegallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    /* flex-direction: row; */
+    /* max-width: 100%; */
+  } 
+  .dessertgallery{
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr ;
+    justify-items: center;
+    column-gap: 2rem;
+  }
+  .dessertgallery > :nth-child(1){
+    grid-column: 2/span 1;
+  }
+  .dessertgallery > :nth-child(2){
+    grid-column: 3/span 1;
+  }
+  .app > div,.entree > div, .dessert >div {
+  height:40vh;
+  width: 15vw;
+  }
+  .app,.entree,.dessert{
+    margin: 0;
+    margin-right: 5%;
+    
+  }
+  .appgallery > :nth-child(3), .entreegallery > :nth-child(3){
+    /* display: grid; */
+    grid-column: 3/span 1;
+    grid-row: 1;
+    justify-content: center;
+    align-items: center;
+    
+  }
+  .activepage{
+    z-index:5;
+    position: absolute;
+  }
+  .secondpage{
+    z-index:3;
+    margin-left: -11rem;
+    transform: scale(0.95);
+   
+  }
+  .lastpage{
+    z-index: 0;
+    margin-left: -11rem;
+    transform: scale(0.9);
+    
+  }
+  /* :focus {
+    /* z-index: 10; */
+    /* transform: rotateY(180deg); */
+  
+  .logos{
+    justify-items: center;
+  }
+}
+@media (prefers-reduced-motion){
+  .app > div:hover, .entree > div:hover, .dessert > div:hover {
+    transform: scale(1);
+    /* transform: translateX(-40px); */
+    transition: none;
+  }
+  .app > div:focus, .entree > div:focus, .dessert > div:focus {
+    /* transform: translateY(-40px)scale(1.1); */
+    transition: none;
+  }
+  html {
+   
+    scroll-behavior: auto;
+    
+
+  }
+  /* additional changes made in the javascript for the go to top button  */
+}
