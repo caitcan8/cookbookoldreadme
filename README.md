@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="banner.png" alt="Caitlin's Cookbook banner" width="100%">
+  <img width=100% alt="banner" src="https://github.com/user-attachments/assets/e7614381-3a32-435f-b1d8-ebb9dcb6b42a" />
 </p>
 
 <h3 align="center">A hand-illustrated, accessibility-first recipe site</h3>
